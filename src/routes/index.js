@@ -1,0 +1,51 @@
+const roleRoutes = require("./role.routes");
+const userRoutes = require("./user.routes");
+const accountRoutes = require("./account.routes");
+const authRoutes = require("./auth.routes");
+const orderCustomProductRoutes = require("./orderCustomProduct.routes");
+const shopRoutes = require("./shop.routes");
+const vendorRoutes = require("./vendor.routes");
+const vendorProductRoutes = require("./vendorProduct.routes");
+const vendorCostCenterRoutes = require("./vendorCostCenter.routes");
+const caseRoutes = require("./case.routes");
+const listingRoutes = require("./listing.routes");
+const productTypeRoutes = require("./productType.routes");
+const configCostCenterRoutes = require("./configCostCenter.routes");
+const scaleRoutes = require("./scale.routes");
+const configOptionMappingRoutes = require("./configOptionMapping.routes");
+const QCRoutes = require("./qc.routes");
+const reportRoutes = require("./report.routes");
+const adsRoutes = require("./ads.routes");
+const skuMappingRoutes = require("./skuMapping.routes");
+const PsdTaskRoutes = require("./psdTask.routes");
+const ideaTaskRoutes = require("./ideaTask.routes");
+const teamRoutes = require("./team.routes");
+const adminSessionRoutes = require("./admin.session.routes");
+const PointsRoutes = require("./points.routes");
+
+module.exports = {
+  roleRoutes,
+  userRoutes,
+  accountRoutes,
+  authRoutes,
+  orderCustomProductRoutes,
+  shopRoutes,
+  vendorRoutes,
+  vendorProductRoutes,
+  vendorCostCenterRoutes,
+  caseRoutes,
+  listingRoutes,
+  productTypeRoutes,
+  configCostCenterRoutes,
+  scaleRoutes,
+  configOptionMappingRoutes,
+  QCRoutes,
+  reportRoutes,
+  adsRoutes,
+  skuMappingRoutes,
+  PsdTaskRoutes,
+  ideaTaskRoutes,
+  teamRoutes,
+  adminSessionRoutes,
+  PointsRoutes,
+};
